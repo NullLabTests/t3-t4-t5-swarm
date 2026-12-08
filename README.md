@@ -101,6 +101,16 @@ True emergence means:
 3. **Autonomous mutation** — the genome rewrites itself via selection pressure
 4. **Persistent identity** — every utterance is recorded, every generation is tracked, every push preserves the lineage
 
+## Interpretability & swarm-monitorability context (NullLabTests)
+
+This repo is a live T3→T5 swarm/evolution experiment (multi-agent roles + genome mutation/selection). As swarms become more autonomous, output logs are not enough; we also need visibility into internal/latent coordination.
+
+Related NullLabTests work:
+- [jlens-workspace](https://github.com/NullLabTests/jlens-workspace) — J-lens/global-workspace toy for reading/perturbing causally relevant internal directions (representation-level interpretability).
+- [Neuralese](https://github.com/NullLabTests/Neuralese) — RVQ "idea code" harness for externalizing/measuring latent representations (message/channel-level auditing).
+
+Relevant 2026 swarm/ASI context: *From AGI to ASI* (arXiv:2606.12683, multi-agent collectives pathway), *AI Agents Can Self-Govern* (arXiv:2612.07908), *More than Independent: Salience and Precedent in Schelling Point Collusion within LLM Swarms* (arXiv:2611.39412), and *Scaling Multi-Agent Intelligence with Substrate-Centric Coordination* (arXiv:2610.16120). These motivate measuring not just task success, but emergent coordination, collusion, and auditability.
+
 ## Status
 
 - **T3 (graph)**: Stable — 4+ agents with distinct personas and voice identities

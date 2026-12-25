@@ -1,0 +1,14 @@
+{"gen": 0, "time": 1785172559.2038794, "pulse": "schedule", "detail": "inject_noise@1:0.161"}
+{"gen": 0, "time": 1785172559.203993, "pulse": "schedule", "detail": "self_rewrite@1:0.184"}
+{"gen": 0, "time": 1785172559.206315, "pulse": "pulse", "detail": "rewrote:17"}
+{"gen": 0, "time": 1785172559.2063634, "pulse": "pulse", "detail": "scheduled:2"}
+{"gen": 0, "time": 1785172559.2064037, "pulse": "pulse", "detail": "schedule_evolved"}
+{"gen": 38, "time": 1785193678.8568528, "pulse": "schedule", "detail": "boost_mutation@39:0.097"}
+{"gen": 38, "time": 1785193678.856924, "pulse": "schedule", "detail": "reset_streaks@43:0.173"}
+{"gen": 38, "time": 1785193678.8628395, "pulse": "pulse", "detail": "rewrote:13"}
+{"gen": 38, "time": 1785193678.8628933, "pulse": "pulse", "detail": "scheduled:2"}
+{"gen": 38, "time": 1785193678.8629334, "pulse": "pulse", "detail": "schedule_evolved"}
+{"gen": 65, "pulse": 0.6240739679354252, "emergence_velocity": 0.0644, "ts": 1785456361.4923506}
+{"gen": 94, "pulse": 0.620545, "emergence_velocity": 0.6835, "ts": 1785461907.7265503, "detail": {"rewrites": 20, "crossovers": 1, "fired": 0, "scheduled": 1, "topo_muts": 1}}
+{"gen": 95, "pulse": 0.2, "ev": 0.5175, "ts": 1785462001.9045813, "detail": {"rewrites": 3, "topo": 2}}
+{"gen": 95, "pulse": 0.75, "ev": 0.0, "ts": 1785463013.210355, "detail": {"rewrites": 3, "fired": 0, "latent_pool": 289, "topo": 2}}

@@ -1,0 +1,15 @@
+{"gen": 37, "time": 1785105800.3468416, "changed": 12, "reloaded": ["agent_hooks.py", "auto-echo.py", "entropy.py"], "failed": ["seed_weaver.py", "source_evolver.py", "live_reloader.py", "meta_healer.py", "local_mutator.py", "rewrite_orchestrator.py", "clockwork.py", "quine_loop.py", "endogenous_rewriter.py"]}
+{"gen": 38, "time": 1785250378.7780182, "changed": 46, "reloaded": ["temporal_kernel.py", "self_modify.py", "agent_hooks.py"], "failed": []}
+{"gen": 47, "time": 1785368297.0926065, "changed": 58, "reloaded": ["auto-echo.py", "agent_modules/mutation_op_weaver_manifest_writer.py", "agent_modules/scout.py"], "failed": []}
+{"gen": 65, "time": 1785456370.591847, "changed": 63, "reloaded": ["auto-echo.py", "agent_modules/source_force.py", "agent_modules/scout.py"], "failed": []}
+{"gen": 95, "time": 1785463024.1618168, "changed": 77, "reloaded": ["agent_modules/source_force.py", "agent_modules/scout.py", "agent_modules/metaforge_74.py"]}
+{"gen": 95, "time": 1785463455.720862, "changed": 13, "reloaded": ["agent_modules/source_force.py", "agent_modules/novel_shuffle_import_order_38_0a96.py", "agent_modules/critic.py"]}
+{"gen": 95, "time": 1785464445.4995844, "changed": 13, "reloaded": ["agent_modules/critic.py", "agent_modules/explorer.py", "agent_modules/mutation_op_bridge_t5_metamorph.py"]}
+{"gen": 95, "time": 1785465643.144264, "changed": 16, "reloaded": ["agent_modules/mutation_op_weaver_splice_inject.py", "agent_modules/critic.py", "agent_modules/explorer.py"]}
+{"gen": 97, "time": 1785466434.2413225, "changed": 13, "reloaded": ["agent_modules/critic.py", "agent_modules/explorer.py", "agent_modules/mutation_op_bridge_t5_metamorph.py"]}
+{"gen": 101, "time": 1785467832.695799, "changed": 11, "reloaded": ["agent_modules/critic.py", "agent_modules/explorer.py", "agent_modules/mutation_op_bridge_t5_metamorph.py"]}
+{"gen": 104, "time": 1785469127.64455, "changed": 14, "reloaded": ["agent_modules/seed_weaver.py", "agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py", "agent_modules/source_rewriter.py"]}
+{"gen": 106, "time": 1785470417.6817474, "changed": 18, "reloaded": ["agent_modules/bridge.py", "agent_modules/critic.py", "agent_modules/explorer.py"]}
+{"gen": 106, "time": 1785470515.57809, "changed": 11, "reloaded": ["agent_modules/critic.py", "agent_modules/explorer.py", "agent_modules/mutation_op_bridge_t5_metamorph.py"]}
+{"gen": 107, "time": 1785506624.399689, "changed": 22, "reloaded": ["agent_modules/bridge.py", "agent_modules/critic.py", "agent_modules/mutation_op_nova_loop_evolver.py"]}
+{"gen": 110, "time": 1785507254.6721597, "changed": 23, "reloaded": ["agent_modules/bridge.py", "agent_modules/critic.py", "agent_modules/explorer.py"]}

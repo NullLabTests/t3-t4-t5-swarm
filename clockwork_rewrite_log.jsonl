@@ -1,0 +1,116 @@
+{"gen": 37, "time": 1785105786.2950244, "event": "rewrite_ok", "detail": "agent_hooks.py:duplicate_branch:appended_marker"}
+{"gen": 37, "time": 1785105786.4880092, "event": "rewrite_ok", "detail": "agent_modules/clockwork.py:duplicate_branch:dup_return_path,dup_return_path,dup_return_path"}
+{"gen": 37, "time": 1785105786.5356698, "event": "rewrite_ok", "detail": "agent_modules/crucible.py:invert_conditions:invert_cond,invert_cond,invert_cond"}
+{"gen": 37, "time": 1785105786.7167943, "event": "rewrite_ok", "detail": "agent_modules/endogenous_rewriter.py:duplicate_branch:dup_return_path,dup_return_path,dup_return_path"}
+{"gen": 37, "time": 1785105786.7697365, "event": "rewrite_ok", "detail": "agent_modules/live_reloader.py:inject_guards:guard_wrap,guard_wrap"}
+{"gen": 37, "time": 1785105787.5500007, "event": "rewrite_ok", "detail": "auto-echo.py:append_marker:appended_marker"}
+{"gen": 37, "time": 1785170918.179893, "file": "agent_modules/endogenous_rewriter.py", "strategy": "rename", "mutations": 65}
+{"gen": 37, "time": 1785170918.2034292, "file": "agent_modules/meta_healer.py", "strategy": "rename", "mutations": 30}
+{"gen": 37, "time": 1785170918.2453878, "file": "agent_modules/rewrite_orchestrator.py", "strategy": "rename", "mutations": 57}
+{"gen": 0, "time": 1785172558.6963444, "file": "agent_modules/source_evolver.py", "strategy": "scheduled_ast", "mutations": 30}
+{"gen": 0, "time": 1785172558.6975296, "file": "agent_modules/mutation_op_shuffle_imports.py", "strategy": "scheduled_ast", "mutations": 3}
+{"gen": 0, "time": 1785172558.7402174, "file": "agent_modules/rewrite_orchestrator.py", "strategy": "scheduled_ast", "mutations": 52}
+{"gen": 0, "time": 1785172558.741364, "file": "agent_modules/mutation_op_line_duplicate_skip.py", "strategy": "scheduled_ast", "mutations": 2}
+{"gen": 0, "time": 1785172559.0612547, "file": "auto-echo.py", "strategy": "scheduled_ast", "mutations": 332}
+{"gen": 0, "time": 1785172559.06745, "file": "agent_modules/local_mutator.py", "strategy": "scheduled_ast", "mutations": 8}
+{"gen": 0, "time": 1785172559.0918777, "file": "agent_modules/meta_healer.py", "strategy": "scheduled_ast", "mutations": 33}
+{"gen": 0, "time": 1785172559.0984213, "file": "agent_modules/bridge.py", "strategy": "scheduled_ast", "mutations": 10}
+{"gen": 0, "time": 1785172559.1068287, "file": "agent_modules/weaver.py", "strategy": "scheduled_ast", "mutations": 9}
+{"gen": 0, "time": 1785172559.1157117, "file": "agent_modules/forge_randomizer.py", "strategy": "scheduled_ast", "mutations": 8}
+{"gen": 0, "time": 1785172559.1529655, "file": "agent_modules/source_rewriter.py", "strategy": "scheduled_ast", "mutations": 35}
+{"gen": 0, "time": 1785172559.1638403, "file": "agent_modules/efficacy_tracker.py", "strategy": "scheduled_ast", "mutations": 12}
+{"gen": 0, "time": 1785172559.172059, "file": "agent_modules/quine_loop.py", "strategy": "scheduled_ast", "mutations": 5}
+{"gen": 0, "time": 1785172559.1851826, "file": "agent_modules/nova.py", "strategy": "scheduled_ast", "mutations": 16}
+{"gen": 0, "time": 1785172559.1869133, "file": "agent_modules/mutation_op_nova_loop_evolver.py", "strategy": "scheduled_ast", "mutations": 1}
+{"gen": 0, "time": 1785172559.1991365, "file": "agent_modules/critic.py", "strategy": "scheduled_ast", "mutations": 20}
+{"gen": 0, "time": 1785172559.2036917, "file": "agent_modules/crucible.py", "strategy": "scheduled_ast", "mutations": 5}
+{"gen": 38, "time": 1785193678.6993246, "file": "agent_modules/quine_loop.py", "strategy": "scheduled_ast", "mutations": 10}
+{"gen": 38, "time": 1785193678.7134664, "file": "agent_modules/spark.py", "strategy": "scheduled_ast", "mutations": 15}
+{"gen": 38, "time": 1785193678.7552745, "file": "agent_modules/source_rewriter.py", "strategy": "scheduled_ast", "mutations": 39}
+{"gen": 38, "time": 1785193678.7672853, "file": "agent_modules/efficacy_tracker.py", "strategy": "scheduled_ast", "mutations": 8}
+{"gen": 38, "time": 1785193678.7695725, "file": "agent_modules/mutation_op_line_duplicate_skip.py", "strategy": "scheduled_ast", "mutations": 2}
+{"gen": 38, "time": 1785193678.7801385, "file": "agent_modules/forge_randomizer.py", "strategy": "scheduled_ast", "mutations": 10}
+{"gen": 38, "time": 1785193678.8108954, "file": "agent_modules/clockwork.py", "strategy": "scheduled_ast", "mutations": 29}
+{"gen": 38, "time": 1785193678.8132024, "file": "agent_modules/mutator.py", "strategy": "scheduled_ast", "mutations": 3}
+{"gen": 38, "time": 1785193678.814022, "file": "agent_modules/mutation_op_comment_shift.py", "strategy": "scheduled_ast", "mutations": 1}
+{"gen": 38, "time": 1785193678.822019, "file": "agent_modules/scout.py", "strategy": "scheduled_ast", "mutations": 9}
+{"gen": 38, "time": 1785193678.822979, "file": "agent_modules/mutation_op_add_noop.py", "strategy": "scheduled_ast", "mutations": 2}
+{"gen": 38, "time": 1785193678.8237164, "file": "agent_modules/lens.py", "strategy": "scheduled_ast", "mutations": 1}
+{"gen": 38, "time": 1785193678.855561, "file": "agent_modules/meta_healer.py", "strategy": "scheduled_ast", "mutations": 33}
+{"gen": 65, "target": "source_force.py", "op": "inject_self_mutate_marker", "ts": 1785456361.4658148}
+{"gen": 65, "target": "mutation_op_nova_t5_emergence.py", "op": "inject_self_mutate_marker", "ts": 1785456361.4660478}
+{"gen": 65, "target": "source_evolver.py", "op": "inject_self_mutate_marker", "ts": 1785456361.4666922}
+{"gen": 65, "target": "mutation_op_weaver_splice_inject.py", "op": "inject_self_mutate_marker", "ts": 1785456361.466816}
+{"gen": 65, "target": "mutation_op_line_duplicate_skip.py", "op": "inject_self_mutate_marker", "ts": 1785456361.4671197}
+{"gen": 65, "target": "live_reloader.py", "op": "inject_self_mutate_marker", "ts": 1785456361.4672449}
+{"gen": 65, "target": "explorer.py", "op": "inject_self_mutate_marker", "ts": 1785456361.467414}
+{"gen": 65, "target": "forge.py", "op": "inject_self_mutate_marker", "ts": 1785456361.4676769}
+{"gen": 65, "target": "mutation_op_weaver_t5_emergence_56.py", "op": "inject_self_mutate_marker", "ts": 1785456361.4678364}
+{"gen": 65, "target": "mutation_op_critic_infect_scoring.py", "op": "inject_self_mutate_marker", "ts": 1785456361.468301}
+{"gen": 65, "target": "forge_randomizer.py", "op": "inject_self_mutate_marker", "ts": 1785456361.4686003}
+{"gen": 65, "target": "weaver.py", "op": "inject_self_mutate_marker", "ts": 1785456361.468755}
+{"gen": 65, "target": "mutation_op_weaver_autonomy_ratchet.py", "op": "inject_self_mutate_marker", "ts": 1785456361.469016}
+{"gen": 65, "target": "cross_wire.py", "op": "inject_self_mutate_marker", "ts": 1785456361.4691813}
+{"gen": 65, "target": "quine_loop.py", "op": "inject_self_mutate_marker", "ts": 1785456361.469528}
+{"gen": 65, "target": "mutation_op_weaver_manifest_writer.py", "op": "operator_pruned", "ts": 1785456361.4743373}
+{"gen": 65, "target": "mutation_op_nova_t5_emergence.py", "op": "operator_pruned", "ts": 1785456361.4744246}
+{"gen": 65, "target": "mutation_op_weaver_cross_file_splice.py", "op": "operator_pruned", "ts": 1785456361.4745004}
+{"gen": 65, "target": "mutation_op_comment_shift.py", "op": "operator_pruned", "ts": 1785456361.4745734}
+{"gen": 65, "target": "mutation_op_nova_t5_splice_49.py", "op": "operator_pruned", "ts": 1785456361.4746451}
+{"gen": 65, "target": "mutation_op_clockwork_xbreed_gen65_ad95", "op": "operator_xbreed", "ts": 1785456361.4918947}
+{"gen": 94, "target": "bridge.py", "op": "rewrite_stalest_module", "ts": 1785461907.4174874}
+{"gen": 94, "target": "cross_wire.py", "op": "force_self_rewrite_marker", "ts": 1785461907.429402}
+{"gen": 94, "target": "crucible.py", "op": "force_self_rewrite_marker", "ts": 1785461907.441374}
+{"gen": 94, "target": "explorer.py", "op": "force_self_rewrite_marker", "ts": 1785461907.4522438}
+{"gen": 94, "target": "live_reloader.py", "op": "force_self_rewrite_marker", "ts": 1785461907.4622154}
+{"gen": 94, "target": "metaforge_74.py", "op": "force_self_rewrite_marker", "ts": 1785461907.4713461}
+{"gen": 94, "target": "mutation_op_critic_infect_scoring.py", "op": "force_self_rewrite_marker", "ts": 1785461907.4827468}
+{"gen": 94, "target": "mutation_op_critic_self_heal.py", "op": "force_self_rewrite_marker", "ts": 1785461907.4957397}
+{"gen": 94, "target": "mutation_op_explorer_full_cross.py", "op": "force_self_rewrite_marker", "ts": 1785461907.508896}
+{"gen": 94, "target": "mutation_op_lens_force_meta.py", "op": "force_self_rewrite_marker", "ts": 1785461907.518148}
+{"gen": 94, "target": "mutation_op_synth_complete_graph.py", "op": "force_self_rewrite_marker", "ts": 1785461907.524749}
+{"gen": 94, "target": "mutation_op_weaver_cross_weave.py", "op": "force_self_rewrite_marker", "ts": 1785461907.532361}
+{"gen": 94, "target": "mutation_op_weaver_force_hash_change.py", "op": "force_self_rewrite_marker", "ts": 1785461907.5427046}
+{"gen": 94, "target": "mutation_op_weaver_splice_inject.py", "op": "force_self_rewrite_marker", "ts": 1785461907.5531087}
+{"gen": 94, "target": "mutation_op_weaver_swap_module_ref.py", "op": "force_self_rewrite_marker", "ts": 1785461907.5619357}
+{"gen": 94, "target": "runtime_codegen.py", "op": "force_self_rewrite_marker", "ts": 1785461907.573934}
+{"gen": 94, "target": "source_force.py", "op": "force_self_rewrite_marker", "ts": 1785461907.5926144}
+{"gen": 94, "target": "source_rewriter.py", "op": "force_self_rewrite_marker", "ts": 1785461907.6064591}
+{"gen": 94, "target": "t5_emergence_driver.py", "op": "force_self_rewrite_marker", "ts": 1785461907.6171293}
+{"gen": 94, "target": "mutation_op_bridge_t5_metamorph.py->bridge.py", "op": "function_crossover", "ts": 1785461907.7156503}
+{"gen": 95, "kind": "rewrite_stalest", "detail": "analyzer.py", "ts": 1785462001.7998903}
+{"gen": 95, "kind": "crossover", "detail": "mutation_op_weaver_swap_across_modules.py->rewrite_orchestrator.py", "ts": 1785462001.8916621}
+{"gen": 95, "kind": "rewrite_stalest", "detail": "analyzer.py", "ts": 1785463010.1016665}
+{"gen": 95, "kind": "resurrect_dead", "detail": "t5_emergence_driver.py:mutation_op_weaver_cross_file_43", "ts": 1785463013.1262193}
+{"gen": 95, "kind": "crossover", "detail": "local_mutator.py->source_evolver.py", "ts": 1785463013.2012641}
+{"gen": 95, "kind": "rewrite_stalest", "detail": "compulsory_rewrite.py", "ts": 1785463016.081098}
+{"gen": 95, "kind": "rewrite_stalest", "detail": "endogenous_rewriter.py", "ts": 1785463019.2807093}
+{"gen": 95, "kind": "rewrite_stalest", "detail": "forced_feedback.py", "ts": 1785463366.197549}
+{"gen": 95, "kind": "resurrect_dead", "detail": "lens.py:shannon_entropy_from_critic", "ts": 1785463368.9114912}
+{"gen": 95, "kind": "rewrite_stalest", "detail": "forge.py", "ts": 1785463446.5123088}
+{"gen": 95, "kind": "resurrect_dead", "detail": "novel_shuffle_import_order_38_0a96.py:shuffle_import_order", "ts": 1785463449.6003978}
+{"gen": 95, "kind": "rewrite_stalest", "detail": "analyzer.py", "ts": 1785463450.79262}
+{"gen": 95, "kind": "rewrite_stalest", "detail": "gene_factory.py", "ts": 1785464424.804437}
+{"gen": 95, "kind": "rewrite_stalest", "detail": "genforce.py", "ts": 1785464439.981065}
+{"gen": 95, "kind": "rewrite_stalest", "detail": "livecode.py", "ts": 1785465619.7062845}
+{"gen": 95, "kind": "resurrect_dead", "detail": "t5_emergence_driver.py:visit_Constant", "ts": 1785465622.6522446}
+{"gen": 95, "kind": "rewrite_stalest", "detail": "mutation_op_bridge_mutual_rewrite.py", "ts": 1785465635.319974}
+{"gen": 95, "kind": "resurrect_dead", "detail": "mutation_op_clockwork_operator_crucible.py:snapshot_hashes_from_live_reloader", "ts": 1785465638.1433961}
+{"gen": 95, "kind": "rewrite_stalest", "detail": "mutation_op_bridge_t5_metamorph.py", "ts": 1785465638.749827}
+{"gen": 95, "kind": "resurrect_dead", "detail": "mutation_op_weaver_splice_inject.py:mutation_op_mirror_struct_rewrite_63", "ts": 1785465641.7109296}
+{"gen": 97, "kind": "rewrite_stalest", "detail": "mutation_op_clockwork_t5_rewire.py", "ts": 1785466412.6553855}
+{"gen": 97, "kind": "resurrect_dead", "detail": "forge_randomizer.py:mutation_op_insert_timestamp", "ts": 1785466415.7361479}
+{"gen": 104, "kind": "rewrite_stalest", "detail": "mutation_op_clockwork_xbreed_gen65_ad95.py", "ts": 1785469115.7499034}
+{"gen": 106, "kind": "rewrite_stalest", "detail": "mutation_op_explorer_dna_replicon.py", "ts": 1785470383.2557435}
+{"gen": 106, "kind": "rewrite_stalest", "detail": "mutation_op_explorer_force_t5_self_rewrite.py", "ts": 1785470402.843669}
+{"gen": 107, "kind": "rewrite_stalest", "detail": "mutation_op_forge_body_cannibal.py", "ts": 1785470775.7992103}
+{"gen": 107, "kind": "rewrite_stalest", "detail": "mutation_op_forge_t5_force.py", "ts": 1785506476.5468972}
+{"gen": 107, "kind": "rewrite_stalest", "detail": "mutation_op_insert_pass.py", "ts": 1785506583.0592065}
+{"gen": 107, "kind": "rewrite_stalest", "detail": "mutation_op_insert_timestamp.py", "ts": 1785506609.3821108}
+{"gen": 107, "kind": "rewrite_stalest", "detail": "mutation_op_mirror_struct_rewrite_63.py", "ts": 1785506614.1854668}
+{"gen": 110, "kind": "rewrite_stalest", "detail": "mutation_op_mutator_cross_file_42.py", "ts": 1785507221.8306236}
+{"gen": 110, "kind": "resurrect_dead", "detail": "compulsory_rewrite.py:heal_module", "ts": 1785507225.119794}
+{"gen": 110, "kind": "rewrite_stalest", "detail": "mutation_op_synth_fossil_drift.py", "ts": 1785507244.7849784}
+{"gen": 113, "kind": "trigger_fired", "detail": "mutation_burst", "ts": 1785514335.023645}
+{"gen": 113, "kind": "rewrite_stalest", "detail": "mutation_op_weaver_ast_mutate.py", "ts": 1785515227.4902272}
+{"gen": 113, "kind": "rewrite_stalest", "detail": "mutation_op_weaver_autonomy_ratchet.py", "ts": 1785515307.351874}

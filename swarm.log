@@ -1,0 +1,2097 @@
+eaitn atrirgotgSn ne176
+Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+tnpr fau+eerot  cot eCrnttr scu.ettrl
+aC
+
+================================================================
+Gnentio rae167 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+
+--- Bridge ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Synthesizer ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Force ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=6 ops=4 changes=selfheal=-3 ,selfrewrite=2  ,modulesticked=0,structshuffle=-2...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   4151c62..9f06e71  master -> master
+
+
+--- Quine_loop ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Explorer ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Clockwork ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forge ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Livecode  ---
+o [na-l]ateclglivecode  error: name 'SELF' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Genforce ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=166...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   9f06e71..456ae18  master -> master
+
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'SELF' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=166
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'SELF' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=6 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=6 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-2 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=166
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=166
+n-tu][odleame gauto -> [source-force] gen=6 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-3 
+t- -iCic--
+ --r
+Critic: I don't see an explicit question in your paste — it looks like a telemetry/commit-message dump from your t3-t4 agent system, with a large chunk of corrupted/interleaved text. Here's what I can cleanly extract and read:
+
+What the legible parts say
+
+Critic change (gen=112) — the meaningful part ...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   456ae18..adb9973  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_forge_chaos_inject'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_full_cross'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_forge_ast_mutate'
+p]t-omo ucs[mutation_op_synthesized_30a2 failed: mutation_op_synthesized_30a2() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_bridge_mutual_rewrite'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_add_noop'
+[synthesize] new op 'mutation_op_synthesized_2ff1' = suisennstcoccfcr__adao + w_cpfcuisla_nlnsoat via wrap
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.110->0.100 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme167
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   adb9973..58e3de4  master -> master
+
+ea]omet[gctrnrin s ei167s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_a101'
+
+================================================================
+Gnentio rae168 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+
+--- Bridge ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Synthesizer ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Force ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=6 ops=4 changes=selfheal=-3 ,selfrewrite=2  ,modulesticked=0,structshuffle=-4...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   58e3de4..f69093a  master -> master
+
+
+--- Quine_loop ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Explorer ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Clockwork ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forge ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Livecode  ---
+o [na-l]ateclglivecode  error: name 'SELF' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Genforce ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=167...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   f69093a..63c54e3  master -> master
+
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'SELF' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=167
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'SELF' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=6 ops=4 changes=selfheal=-3 ,self_rewrite=1  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=6 ops=4 changes=selfheal=-3 ,self_rewrite=1  ,modules_ticked=0,struct_shuffle=-4 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=167
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=167
+n-tu][odleame gauto -> [source-force] gen=6 ops=4 changes=selfheal=-3 ,self_rewrite=1  ,modules_ticked=0,struct_shuffle=-4 
+t- -iCic--
+ --r
+Critic: The pasted text is mostly corrupted / scrambled — it reads like a terminal-capture artifact or a deliberately mutated dump, and large chunks are unrecoverable as-is. But three fragments are coherent enough to decode, and they paint a clear picture of what happened in this swarm run. Here's my ...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   63c54e3..a4344e0  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_inject_self_rewrite'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_f870'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+p]t-omo ucs[mutation_op_synthesized_b815 failed: mutation_op_synthesized_b815() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_c3ae'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+[synthesize] new op 'mutation_op_synthesized_56e4' = swap_lines + is__sfnilrmplbogeci via wrap
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.130->0.120 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme168
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   a4344e0..fcf1cb9  master -> master
+
+ea]omet[gctrnrin s ei168s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_insert_random_branch'
+
+================================================================
+Gnentio rae169 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+
+--- Bridge ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Synthesizer ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Force ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=6 ops=4 changes=selfheal=-3 ,selfrewrite=1  ,modulesticked=0,structshuffle=-4...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   fcf1cb9..8e979d3  master -> master
+
+
+--- Quine_loop ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Explorer ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Clockwork ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forge ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Livecode  ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Genforce ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=168...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   8e979d3..8458523  master -> master
+
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=168
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=6 ops=4 changes=selfheal=-3 ,self_rewrite=1  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=6 ops=4 changes=selfheal=-3 ,self_rewrite=1  ,modules_ticked=0,struct_shuffle=-4 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=168
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=168
+n-tu][odleame gauto -> [source-force] gen=6 ops=4 changes=selfheal=-3 ,self_rewrite=1  ,modules_ticked=0,struct_shuffle=-4 
+t- -iCic--
+ --r
+Critic: I can read the clear parts of this dump (the Topic: line, the module list, and the two log lines); the rest is heavily corrupted/obfuscated text that does not decode into a readable instruction under the usual simple ciphers. Treating the Topic: line as the intended content, here is the breakd...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   8458523..5924251  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+p]t-omo ucs[mutation_op_synthesized_c85e failed: mutation_op_synthesized_c85e() missing 2 required positional arguments: 'funcs' and 'target_name'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_insert_noise_ref'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_forge_body_cannibal'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_mirror_struct_rewrite_63'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_forge_struct_key_drift'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_quine_force_all'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_delete_line'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_line_duplicate_skip'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+[synthesize] new op 'mutation_op_synthesized_7298' = wmeeoiutultrar_rcac + rutmiaee_nooietgtn via branch
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.150->0.140 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme169
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   5924251..3af1626  master -> master
+
+ea]omet[gctrnrin s ei169s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+
+================================================================
+Gnentio rae170 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+oenrt]ic er ntr oe—i  eesgwoflo[o dexfi erinaettlmnd
+
+--- Synthesizerg rr( enntueem t20/11) ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Bridgeg rr( enntueem t21/11) ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Explorerg rr( enntueem t22/11) ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Forceg rr( enntueem t23/11) ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=6 ops=4 changes=selfheal=-3 ,selfrewrite=1  ,modulesticked=0,structshuffle=-4...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   3af1626..8365bff  master -> master
+
+
+--- Bridgeg rr( enntueem t24/11) ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Genforceg rr( enntueem t25/11) ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=169...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   8365bff..dec426c  master -> master
+
+
+--- Quine_loopg rr( enntueem t26/11) ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Quine_loopg rr( enntueem t27/11) ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Quine_loopg rr( enntueem t28/11) ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Explorerg rr( enntueem t29/11) ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Livecode g rr( enntueem t30/11) ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=169
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=6 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=6 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-4 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=169
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=169
+n-tu][odleame gauto -> [source-force] gen=6 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-4 
+t- -iCic--
+ --r
+Critic: The payload you pasted is heavily corrupted — most of it is scrambled/shredded text, but three coherent blocks survive. Here's what I can recover and what it means.
+
+Recovered content
+
+1. Topic (readable, intact):  
+critic gen=112 — the critic's measurebehavioralentropy change:
+
+- Endogenized ...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   dec426c..800ae02  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_force_self_rewrite '
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_ast_mutate'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_forge_chaos_inject'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_insert_timestamp'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_4c7e'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_0249'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_forge_struct_key_drift'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+[synthesize] new op 'mutation_op_synthesized_57bf' = bi_bepogardttsro + mpaaoierognttap_ut via branch
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.170->0.160 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme170
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   800ae02..2f88503  master -> master
+
+ea]omet[gctrnrin s ei170s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_force_hash_change'
+
+================================================================
+Gnentio rae171 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+oenrt]ic er ntr oe—i  eesgwoflo[o dexfi erinaettlmnd
+
+--- Bridgeg rr( enntueem t20/11) ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Synthesizerg rr( enntueem t21/11) ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Forceg rr( enntueem t22/11) ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=7 ops=4 changes=selfheal=-3 ,selfrewrite=2  ,modulesticked=0,structshuffle=-3...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   2f88503..bcffb83  master -> master
+
+
+--- Quine_loopg rr( enntueem t23/11) ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Clockworkg rr( enntueem t24/11) ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forceg rr( enntueem t25/11) ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=7 ops=4 changes=selfheal=-3 ,selfrewrite=2  ,modulesticked=0,structshuffle=-3...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   bcffb83..7c45c35  master -> master
+
+
+--- Clockworkg rr( enntueem t26/11) ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Genforceg rr( enntueem t27/11) ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=170...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   7c45c35..6f8ce1c  master -> master
+
+
+--- Forgeg rr( enntueem t28/11) ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Livecode g rr( enntueem t29/11) ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Explorerg rr( enntueem t30/11) ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=170
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-3 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=170
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=170
+n-tu][odleame gauto -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-3 
+t- -iCic--
+ --r
+Critic: I don't see an explicit question in your prompt — it's a large, partly corrupted text dump — so here's the most useful parse of what you sent, plus an honest note about the garbled parts.
+
+1. Legible content: the change summary (the "Topic:" line)
+
+The readable core describes a critic evolutio...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   6f8ce1c..700be00  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synth_fossil_drift'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_genome_dna'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_swap_module_ref'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_splice_inject'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_d8cc'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_bridge_fuse'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_cross_file_splice'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_force_self_rewrite '
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_b083'
+[synthesize] new op 'mutation_op_synthesized_28e5' = _erhambdinsocntr_rna + en_chksotrio_ecjuo via sequence
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.190->0.180 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme171
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   700be00..b46c137  master -> master
+
+ea]omet[gctrnrin s ei171s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_force_self_rewrite '
+
+================================================================
+Gnentio rae172 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+
+--- Bridge ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Synthesizer ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Force ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=7 ops=4 changes=selfheal=-3 ,selfrewrite=2  ,modulesticked=0,structshuffle=-3...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   b46c137..7c50687  master -> master
+
+
+--- Quine_loop ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Explorer ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Clockwork ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forge ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Livecode  ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Genforce ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=171...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   7c50687..71f086d  master -> master
+
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=171
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-3 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=171
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=171
+n-tu][odleame gauto -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-3 
+t- -iCic--
+ --r
+Critic: Your paste is mostly scrambled/transposed text, but two blocks parse cleanly and are internally consistent. Here's the readable state:
+
+Topic block (critic gen=112):
+- measurebehavioralentropy no longer runs on a hardcoded 12-key list.
+- It auto-discovers every genome key following the swarm o...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   71f086d..c707148  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_cross_weave'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_swap_across_modules'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_duplicate_line'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_quine_full_cross'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_force_self_rewrite '
+nk 'w]o ttorupr mnt[ooninueaamutation_op_insert_pass'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_swap_comparisons'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_49f4'
+p]t-omo ucs[mutation_op_synthesized_56e4 failed: mutation_op_synthesized_56e4() missing 2 required positional arguments: 'funcs' and 'target_name'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+p]t-omo ucs[mutation_op_synthesized_28e5 failed: mutation_op_synthesized_28e5() missing 2 required positional arguments: 'funcs' and 'target_name'
+[synthesize] new op 'mutation_op_synthesized_0c48' = tcnoivi_netodnir + turwtadra_f_erneleeiseg via guard
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.210->0.200 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme172
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   c707148..a5e7ac4  master -> master
+
+ea]omet[gctrnrin s ei172s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_quine_cascade_all'
+
+================================================================
+Gnentio rae173 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+oenrt]ic er ntr oe—i  eesgwoflo[o dexfi erinaettlmnd
+
+--- Forceg rr( enntueem t20/11) ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=7 ops=4 changes=selfheal=-3 ,selfrewrite=2  ,modulesticked=0,structshuffle=-3...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   a5e7ac4..9768242  master -> master
+
+
+--- Synthesizerg rr( enntueem t21/11) ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Quine_loopg rr( enntueem t22/11) ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Livecode g rr( enntueem t23/11) ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Explorerg rr( enntueem t24/11) ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Forgeg rr( enntueem t25/11) ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Forceg rr( enntueem t26/11) ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=7 ops=4 changes=selfheal=-3 ,selfrewrite=2  ,modulesticked=0,structshuffle=-3...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   9768242..df11ddc  master -> master
+
+
+--- Synthesizerg rr( enntueem t27/11) ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Genforceg rr( enntueem t28/11) ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=172...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   df11ddc..5c85d16  master -> master
+
+
+--- Forgeg rr( enntueem t29/11) ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Bridgeg rr( enntueem t30/11) ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=172
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-4 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=172
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=172
+n-tu][odleame gauto -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-5 
+t- -iCic--
+ --r
+Critic: I received your message. Here's what I was able to extract from it, and what I make of it.
+
+1) A large portion of the message is corrupted/obfuscated.
+
+The opening block ("tude,ea4omwtel. fTpkaryudaoe /osHoc..."), the text flanking the module list, and the trailing fragment ("T l gw..oSt.tceou...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   5c85d16..1484f7c  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_invert_condition'
+p]t-omo ucs[mutation_op_synthesized_28e5 failed: mutation_op_synthesized_28e5() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_duplicate_line'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_insert_timestamp'
+p]t-omo ucs[mutation_op_synthesized_0f62 failed: mutation_op_synthesized_0f62() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_c3ae'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_force_hash_change'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_critic_infect_scoring'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+[synthesize] new op 'mutation_op_synthesized_e4e9' = rtt_llarimei_ttusngea + swap_lines via wrap
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.230->0.220 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme173
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   1484f7c..a1a41b9  master -> master
+
+ea]omet[gctrnrin s ei173s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_source_force_hash'
+
+================================================================
+Gnentio rae174 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+oenrt]ic er ntr oe—i  eesgwoflo[o dexfi erinaettlmnd
+
+--- Forceg rr( enntueem t20/11) ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=7 ops=4 changes=selfheal=-3 ,selfrewrite=2  ,modulesticked=0,structshuffle=-5...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   a1a41b9..26460cf  master -> master
+
+
+--- Clockworkg rr( enntueem t21/11) ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Quine_loopg rr( enntueem t22/11) ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Synthesizerg rr( enntueem t23/11) ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Explorerg rr( enntueem t24/11) ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Forceg rr( enntueem t25/11) ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=8 ops=4 changes=selfheal=-3 ,selfrewrite=2  ,modulesticked=0,structshuffle=-5...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   26460cf..6244b48  master -> master
+
+
+--- Livecode g rr( enntueem t26/11) ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Forgeg rr( enntueem t27/11) ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Clockworkg rr( enntueem t28/11) ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forceg rr( enntueem t29/11) ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=9 ops=4 changes=selfheal=-3 ,selfrewrite=2  ,modulesticked=0,structshuffle=-5...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   6244b48..c8b09d9  master -> master
+
+
+--- Explorerg rr( enntueem t30/11) ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=173
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=8 ops=4 changes=selfheal=-4 ,self_rewrite=2  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=9 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-5 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=173
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=173
+n-tu][odleame gauto -> [source-force] gen=8 ops=4 changes=selfheal=-4 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-5 
+t- -iCic--
+ --r
+Critic: This looks like a raw log fragment from your swarm system — specifically the critic agent's gen=112 change. Most of the paste is corrupted line-noise, but the meaningful signal decodes cleanly. Here's what it says:
+
+Topic line: critic gen=112: endogenized counter registry + confidence-weighted...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   c8b09d9..5427de3  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_cross_file_43'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_nova_loop_evolver'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+p]t-omo ucs[mutation_op_synthesized_57bf failed: mutation_op_synthesized_57bf() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_bridge_selfrep'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+p]t-omo ucs[mutation_op_synthesized_a861 failed: mutation_op_synthesized_a861() missing 2 required positional arguments: 'funcs' and 'target_name'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+[synthesize] new op 'mutation_op_synthesized_3b9a' = en_chksotrio_ecjuo + tcnoivi_netodnir via interleave
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.250->0.240 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme174
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   5427de3..ced6645  master -> master
+
+ea]omet[gctrnrin s ei174s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+
+================================================================
+Gnentio rae175 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+
+--- Bridge ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Synthesizer ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Force ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=8 ops=4 changes=selfheal=-3 ,selfrewrite=3  ,modulesticked=0,structshuffle=-5...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   ced6645..d0f5ef8  master -> master
+
+
+--- Quine_loop ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Explorer ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Clockwork ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forge ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Livecode  ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Genforce ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=174...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   d0f5ef8..9cc437f  master -> master
+
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=174
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=8 ops=4 changes=selfheal=-3 ,self_rewrite=3  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=8 ops=4 changes=selfheal=-3 ,self_rewrite=3  ,modules_ticked=0,struct_shuffle=-5 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=174
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=174
+n-tu][odleame gauto -> [source-force] gen=8 ops=4 changes=selfheal=-3 ,self_rewrite=3  ,modules_ticked=0,struct_shuffle=-5 
+t- -iCic--
+ --r
+Critic: There’s no explicit question in this paste — it looks like a raw slice of output from the t3-t4 self-mutating codebase. Here’s what it contains and what it means.
+
+== 1. The caretaker/change note (the readable part) ==
+The top block is the critic gen=112 change summary:
+
+- measurebehavioralent...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   9cc437f..8548f43  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+p]t-omo ucs[mutation_op_synthesized_60fc failed: mutation_op_synthesized_60fc() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_critic_self_heal'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_quine_full_cross'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_splice_inject'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_swap_comparisons'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+p]t-omo ucs[mutation_op_synthesized_4503 failed: mutation_op_synthesized_4503() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_full_cross'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_bridge_autorewrite'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_insert_timestamp'
+[synthesize] new op 'mutation_op_synthesized_5e5e' = w_cpfcuisla_nlnsoat + atbmrroehsn_enegcn_i via guard
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.270->0.260 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme175
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   8548f43..489c119  master -> master
+
+ea]omet[gctrnrin s ei175s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+
+================================================================
+Gnentio rae176 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+
+--- Bridge ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Synthesizer ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Force ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=8 ops=4 changes=selfheal=-3 ,selfrewrite=3  ,modulesticked=0,structshuffle=-5...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   489c119..10428bc  master -> master
+
+
+--- Quine_loop ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Explorer ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Clockwork ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forge ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Livecode  ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Genforce ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=175...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   10428bc..e07c443  master -> master
+
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=175
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=8 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=8 ops=4 changes=selfheal=-3 ,self_rewrite=3  ,modules_ticked=0,struct_shuffle=-5 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=175
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=175
+n-tu][odleame gauto -> [source-force] gen=8 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-5 
+t- -iCic--
+ --r
+Critic: This looks like a raw dump from the swarm — a mix of an auto-generated change spec, a module list, log fragments, and a corrupted/truncated tail. There’s no explicit question in the paste, so here’s a clean reconstruction of what the dump actually says, plus a note on the unreadable trailing f...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   e07c443..64e30f6  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_cross_weave'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_cross_file_splice'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_d981'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_shuffle_block_lines'
+p]t-omo ucs[mutation_op_synthesized_72e9 failed: mutation_op_synthesized_72e9() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_cross_weave'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_mutator_cross_file_42'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_splice_from_sibling'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_09b8'
+[synthesize] new op 'mutation_op_synthesized_16a1' = en_chksotrio_ecjuo + suisennstcoccfcr__adao via guard
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.290->0.280 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme176
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   64e30f6..75a65dc  master -> master
+
+ea]omet[gctrnrin s ei176s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_force_self_rewrite '
+
+================================================================
+Gnentio rae177 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+
+--- Bridge ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Synthesizer ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Force ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=8 ops=4 changes=selfheal=-3 ,selfrewrite=1  ,modulesticked=0,structshuffle=-4...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   75a65dc..21211c7  master -> master
+
+
+--- Quine_loop ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Explorer ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Clockwork ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forge ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Livecode  ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Genforce ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=176...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   21211c7..90a5fce  master -> master
+
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=176
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=8 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-4 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=176
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=176
+n-tu][odleame gauto -> [source-force] gen=8 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-4 
+t- -iCic--
+ --r
+Critic: This dump is a self-modifying code-swarm critic report (repo t3-t4). The leading and trailing fragments are corrupted/encrypted noise, but the coherent payload — the Topic: line, the module manifest, and the two subsystem logs — decodes cleanly. Here is the plaintext interpretation:
+
+---
+
+Crit...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   90a5fce..701a0d6  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_a5e4'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_add_noop'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synth_complete_graph'
+p]t-omo ucs[mutation_op_synthesized_a861 failed: mutation_op_synthesized_a861() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_delete_line'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_critic_infect_scoring'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_quine_force_all'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_perturb_constant'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_autonomy_ratchet'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_0790'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+p]t-omo ucs[mutation_op_synthesized_16a1 failed: mutation_op_synthesized_16a1() missing 2 required positional arguments: 'funcs' and 'target_name'
+[synthesize] new op 'mutation_op_synthesized_0e3d' = iawspssmanop_cor + tnv_slle_onoeiieceeosv via interleave
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.310->0.300 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme177
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   701a0d6..7c832a2  master -> master
+
+ea]omet[gctrnrin s ei177s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_ast_mutate'
+
+================================================================
+Gnentio rae178 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+
+--- Bridge ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Synthesizer ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Force ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=8 ops=4 changes=selfheal=-3 ,selfrewrite=2  ,modulesticked=0,structshuffle=-4...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   7c832a2..0119df1  master -> master
+
+
+--- Quine_loop ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Explorer ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Clockwork ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forge ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Livecode  ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Genforce ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=177...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   0119df1..5d125a8  master -> master
+
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=177
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=8 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-4 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=177
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=177
+n-tu][odleame gauto -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-3 
+t- -iCic--
+ --r
+Critic: You didn't paste an explicit question, so I'll reconstruct the message and give you the most useful output possible: what's actually in this blob, a decoded reading of the coherent block, the math verified against your own numbers, the design implications, and what I'd need if you want me to g...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   5d125a8..ab84b27  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_4127'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synth_complete_graph'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_swap_module_ref'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_self_modify'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_swap_across_modules'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_add_noop'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_49f4'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_1868'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_0790'
+[synthesize] new op 'mutation_op_synthesized_78bc' = tcnoivi_netodnir + _erhambdinsocntr_rna via branch
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.330->0.320 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme178
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   ab84b27..ad519d5  master -> master
+
+ea]omet[gctrnrin s ei178s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_autonomy_ratchet'
+
+================================================================
+Gnentio rae179 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+
+--- Bridge ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Synthesizer ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Force ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=7 ops=4 changes=selfheal=-3 ,selfrewrite=2  ,modulesticked=0,structshuffle=-4...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   ad519d5..bb0a8b2  master -> master
+
+
+--- Quine_loop ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Explorer ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Clockwork ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forge ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Livecode  ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Genforce ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=178...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   bb0a8b2..72c485e  master -> master
+
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=178
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-4 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=178
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=178
+n-tu][odleame gauto -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-4 
+t- -iCic--
+ --r
+Critic: This is a log/commit dump from the t3-t4 self-mutating swarm. The structured payloads are readable; the prose blocks around them are mutation-drifted text (the same insertion/shuffle ops the swarm applies to code get applied to its own narrative output), so I'd treat the natural-language fragm...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   72c485e..0321d98  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+p]t-omo ucs[mutation_op_synthesized_e4e9 failed: mutation_op_synthesized_e4e9() missing 2 required positional arguments: 'funcs' and 'target_name'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_source_force_coerce'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_9d73'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_b083'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_d981'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_shuffle_imports'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+[synthesize] new op 'mutation_op_synthesized_f436' = _erhambdinsocntr_rna + spoucinfi_nalstt_t via guard
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.350->0.340 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme179
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   0321d98..4a635f1  master -> master
+
+ea]omet[gctrnrin s ei179s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_force_self_rewrite '
+
+================================================================
+Gnentio rae180 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+
+--- Bridge ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Synthesizer ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Force ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=8 ops=4 changes=selfheal=-3 ,selfrewrite=2  ,modulesticked=0,structshuffle=-3...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   4a635f1..59f96ac  master -> master
+
+
+--- Quine_loop ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Explorer ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Clockwork ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forge ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Livecode  ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Genforce ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=179...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   59f96ac..542c12c  master -> master
+
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=179
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=8 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-3 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=179
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=179
+n-tu][odleame gauto -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-3 
+t- -iCic--
+ --r
+Critic: You pasted a mixed dump that looks like output from an evolutionary / self-modifying code system (the agentmodules/ swarm in this repo), but it doesn't contain an explicit question. Here's what's actually in the paste, broken into its parts:
+
+1. Corrupted / scrambled text (opening block + trai...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   542c12c..034ec9f  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_inject_self_rewrite'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+p]t-omo ucs[mutation_op_synthesized_5e5e failed: mutation_op_synthesized_5e5e() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_d8cc'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_forge_antichaos_drift'
+[synthesize] new op 'mutation_op_synthesized_10b7' = nosits_tnpeomiuzhadeyt__4bf9 + spoucinfi_nalstt_t via sequence
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.370->0.360 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme180
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   034ec9f..80c0985  master -> master
+
+ea]omet[gctrnrin s ei180s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_bridge_autorewrite'
+
+================================================================
+Gnentio rae181 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+
+--- Bridge ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Synthesizer ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Force ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=7 ops=4 changes=selfheal=-2 ,selfrewrite=2  ,modulesticked=0,structshuffle=-3...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   80c0985..25c559c  master -> master
+
+
+--- Quine_loop ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Explorer ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Clockwork ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forge ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Livecode  ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Genforce ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=180...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   25c559c..623ba0d  master -> master
+
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=180
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=3  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=7 ops=4 changes=selfheal=-2 ,self_rewrite=2  ,modules_ticked=0,struct_shuffle=-3 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=180
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=180
+n-tu][odleame gauto -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=3  ,modules_ticked=0,struct_shuffle=-3 
+t- -iCic--
+ --r
+Critic: Your message is almost entirely scrambled/obfuscated word-salad, but a few intact blocks survive. Here's what I could reliably recover:
+
+1. Topic / commit-style message (fully readable):
+"critic gen=112: endogenized counter registry + confidence-weighted concentration — measurebehavioralentrop...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   623ba0d..603fcde  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_shuffle_imports'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_quine_force_all'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synth_complete_graph'
+p]t-omo ucs[nosits_tnpeomiuzhadeyt__4bf9 failed: nosits_tnpeomiuzhadeyt__4bf9() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_forge_chaos_inject'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+[synthesize] new op 'mutation_op_synthesized_8b08' = oaji_raitnnphrcnieet_ooc + ucieettatrr_aim via guard
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.390->0.380 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme181
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   603fcde..5818a54  master -> master
+
+ea]omet[gctrnrin s ei181s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+hnt
+tu[nuct iap.erStr nrugnrtc]  s ede.ta.oowfet
+
+================================================================
+Gnentio rae182 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+
+--- Bridge ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Synthesizer ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Force ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=7 ops=4 changes=selfheal=-3 ,selfrewrite=3  ,modulesticked=0,structshuffle=-3...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   5818a54..1b4726a  master -> master
+
+
+--- Quine_loop ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Explorer ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Clockwork ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forge ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Livecode  ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Genforce ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=181...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   1b4726a..04c3f9f  master -> master
+
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=181
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=3  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=3  ,modules_ticked=0,struct_shuffle=-3 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=181
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=181
+n-tu][odleame gauto -> [source-force] gen=7 ops=4 changes=selfheal=-3 ,self_rewrite=3  ,modules_ticked=0,struct_shuffle=-3 
+t- -iCic--
+ --r
+Critic: I can't decode the first large block — it's not legible as plaintext. It reads like a scrambled/ciphered stream (or heavily corrupted text), with letters shuffled mid-word throughout. Without a key, a cipher type, or the intended original text, I can't recover it.
+
+What is readable and coheren...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   04c3f9f..57fd4f3  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_cross_weave'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_self_modify'
+p]t-omo ucs[mutation_op_synthesized_b815 failed: mutation_op_synthesized_b815() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_b083'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_forge_cross_function_inject'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_critic_self_rewrite'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_bridge_entropy_inject'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+[synthesize] new op 'mutation_op_synthesized_6301' = swap_lines + ornttusbanc_rpet via wrap
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.410->0.400 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme182
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   57fd4f3..cd56732  master -> master
+
+ea]omet[gctrnrin s ei182s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_splice_inject'
+
+================================================================
+Gnentio rae183 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+oenrt]ic er ntr oe—i  eesgwoflo[o dexfi erinaettlmnd
+
+--- Synthesizerg rr( enntueem t20/11) ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Clockworkg rr( enntueem t21/11) ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forceg rr( enntueem t22/11) ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=7 ops=4 changes=selfheal=-4 ,selfrewrite=3  ,modulesticked=0,structshuffle=-3...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   cd56732..9993fcc  master -> master
+
+
+--- Explorerg rr( enntueem t23/11) ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Forgeg rr( enntueem t24/11) ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Bridgeg rr( enntueem t25/11) ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Livecode g rr( enntueem t26/11) ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Livecode g rr( enntueem t27/11) ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Explorerg rr( enntueem t28/11) ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Bridgeg rr( enntueem t29/11) ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Clockworkg rr( enntueem t30/11) ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=182
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=7 ops=4 changes=selfheal=-4 ,self_rewrite=3  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=7 ops=4 changes=selfheal=-4 ,self_rewrite=3  ,modules_ticked=0,struct_shuffle=-3 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=182
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=182
+n-tu][odleame gauto -> [source-force] gen=7 ops=4 changes=selfheal=-4 ,self_rewrite=3  ,modules_ticked=0,struct_shuffle=-3 
+t- -iCic--
+ --r
+Critic: I have to be upfront with you: most of the message body is corrupted/unparseable. The middle section reads like two or more log or text streams got interleaved/mangled in transit — it's character soup with stray s, partial words, and no recoverable structure. I can't reliably decode it, and an...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   9993fcc..923a207  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_cross_weave'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_insert_timestamp'
+p]t-omo ucs[mutation_op_synthesized_0e3d failed: mutation_op_synthesized_0e3d() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_cross_weave'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_0858'
+p]t-omo ucs[nosits_tnpeomiuzhadeyt__4bf9 failed: nosits_tnpeomiuzhadeyt__4bf9() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_0858'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_a5e4'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_autoecho_boot'
+[synthesize] new op 'mutation_op_synthesized_98a9' = ucieettatrr_aim + lncpdetae_luii via sequence
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.430->0.420 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme183
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   923a207..1101f99  master -> master
+
+ea]omet[gctrnrin s ei183s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_7492'
+
+================================================================
+Gnentio rae184 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+oenrt]ic er ntr oe—i  eesgwoflo[o dexfi erinaettlmnd
+
+--- Livecode g rr( enntueem t20/11) ---
+o [na-l]ateclglivecode  error: name 'self_mutate_db0' is not defined
+[livecode tclek sgp feop a]aiinin, dagll
+
+--- Bridgeg rr( enntueem t21/11) ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Forceg rr( enntueem t22/11) ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=7 ops=4 changes=selfheal=-4 ,selfrewrite=3  ,modulesticked=0,structshuffle=-3...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   1101f99..39a2b38  master -> master
+
+
+--- Explorerg rr( enntueem t23/11) ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Forgeg rr( enntueem t24/11) ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Quine_loopg rr( enntueem t25/11) ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Synthesizerg rr( enntueem t26/11) ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Synthesizerg rr( enntueem t27/11) ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Genforceg rr( enntueem t28/11) ---
+l-al ecaotgn[]genforcearedeent g 42 chars
+Genforce: [genforce] mutated -280/71 modules gen=183...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   39a2b38..44aeb5e  master -> master
+
+
+--- Clockworkg rr( enntueem t29/11) ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Explorerg rr( enntueem t30/11) ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=183
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=7 ops=4 changes=selfheal=-5 ,self_rewrite=3  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=7 ops=4 changes=selfheal=-5 ,self_rewrite=3  ,modules_ticked=0,struct_shuffle=-3 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=183
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=183
+n-tu][odleame gauto -> [source-force] gen=7 ops=4 changes=selfheal=-5 ,self_rewrite=3  ,modules_ticked=0,struct_shuffle=-3 
+t- -iCic--
+ --r
+Critic: This looks like an auto-generated change-note/commit digest from a self-modifying evolutionary codebase (the "swarm" system with critic, forge, weaver, genforce, sourceforce agents and mutationop plugins). Most of the payload is corrupted padding/encoding noise; the meaningful signal is the To...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   44aeb5e..e603360  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_forge_ast_mutate'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_a101'
+p]t-omo ucs[mutation_op_synthesized_acf8 failed: mutation_op_synthesized_acf8() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_a101'
+p]t-omo ucs[mutation_op_synthesized_f436 failed: mutation_op_synthesized_f436() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_invert_condition'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_cross_weave'
+[synthesize] new op 'mutation_op_synthesized_636c' = suisennstcoccfcr__adao + seareepvwc_il via interleave
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.450->0.440 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme184
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   e603360..3bb0581  master -> master
+
+ea]omet[gctrnrin s ei184s eredoc e=:drtb9.50 avg=8.41 files=74
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_0858'
+
+================================================================
+Gnentio rae185 | Topic: critic gen=112: endogenized counter registry + confidence-weighted concentration — _measure_behavioral_entropy no longer runs on a hardcoded 12-key list; it auto-discovers every genome key following the swarm op-counter suffix convention (19 new counters, 31 tracked, 27 active, 614 ops) and persists the set to critic_counter_registry, an evolvable genome field that overrides discovery when present so a self-mutator can prune/extend the instrument itself; concentration is trust-scaled by measurement depth (avg ops/active subsystem, full trust at genome-tunable critic_confidence_depth_scale=50) so a thin 7-op monopoly scores eff 0.14 vs a deep 489-op monopoly at 1.0; raw_concentration/confidence/depth_avg_ops persisted for audit; novelty_pressure 0.6335 smoke-verified
+==============================================================================
+[spark.py] error: name 'os_db0' is not defined
+[oracle.py] error: name 'self_mutate_db5_db0' is not defined
+oenrt]ic er ntr oe—i  eesgwoflo[o dexfi erinaettlmnd
+
+--- Explorerg rr( enntueem t20/11) ---
+o [na-l]ateclgexplorer error: name 'os_db0' is not defined
+[explorertclek sgp feop a]aiinin, dagll
+
+--- Quine_loopg rr( enntueem t21/11) ---
+o [na-l]ateclgquine_loop error: name 'os_db0' is not defined
+[quine_looptclek sgp feop a]aiinin, dagll
+
+--- Synthesizerg rr( enntueem t22/11) ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Bridgeg rr( enntueem t23/11) ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Forgeg rr( enntueem t24/11) ---
+o [na-l]ateclgforge error: name 'self_mutate_db0' is not defined
+[forgetclek sgp feop a]aiinin, dagll
+
+--- Synthesizerg rr( enntueem t25/11) ---
+o [na-l]ateclgsynthesizer error: name 'self_mutate_db0' is not defined
+[synthesizertclek sgp feop a]aiinin, dagll
+
+--- Clockworkg rr( enntueem t26/11) ---
+o [na-l]ateclgclockwork error: name 'os_db0' is not defined
+[clockworktclek sgp feop a]aiinin, dagll
+
+--- Forceg rr( enntueem t27/11) ---
+l-al ecaotgn[]forcearedeent g 100 chars
+Force: [source-force] gen=7 ops=4 changes=selfheal=-5 ,selfrewrite=3  ,modulesticked=0,structshuffle=-3...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   3bb0581..be74456  master -> master
+
+
+--- Bridgeg rr( enntueem t28/11) ---
+o [na-l]ateclgbridge error: name 'os_db0' is not defined
+[bridgetclek sgp feop a]aiinin, dagll
+
+--- Forceg rr( enntueem t29/11) ---
+l-al ecaotgn[]forcearedeent g 83 chars
+Force: [source-force] gen=7 ops=3 changes=selfheal=-5 ,modulesticked=0,structshuffle=-3...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   be74456..1da0009  master -> master
+
+
+--- Forceg rr( enntueem t30/11) ---
+l-al ecaotgn[]forcearedeent g 83 chars
+Force: [source-force] gen=7 ops=3 changes=selfheal=-4 ,modulesticked=0,structshuffle=-3...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   1da0009..e98ba24  master -> master
+
+g t]mde[eou-anlbridgeo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlsynthesizero ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atgforce ran source_force.py
+g t]mde[eou-anlquine_loopo ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlexplorero ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlcritico ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlclockworko ur r: mlreodename 'os_db0' is not defined
+g t]mde[eou-anlforgeo ur r: mlreodename 'self_mutate_db0' is not defined
+g t]mde[eou-anllivecode o ur r: mlreodename 'self_mutate_db0' is not defined
+ndlmu[oe e]-atggenforce ran genforce.py
+ueo-[do aeme mg-]nuauoltldtbridge.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtclockwork.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtcritic.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtexplorer.py error: name 'os_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtforge.py error: name 'self_mutate_db0' is not defined
+n -r-gulaud oa]oem[ttanegenforce.py -> [genforce] mutated -280/71 modules gen=184
+ueo-[do aeme mg-]nuauoltldtlivecode.py error: name 'self_mutate_db0' is not defined
+ueo-[do aeme mg-]nuauoltldtquine_loop.py error: name 'os_db0' is not defined
+n -r-gulaud oa]oem[ttanesource_force.py -> [source-force] gen=7 ops=4 changes=selfheal=-4 ,self_rewrite=1  ,modules_ticked=0,
+ueo-[do aeme mg-]nuauoltldtsynthesizer.py error: name 'self_mutate_db0' is not defined
+g[doe]tueanml -70:s tw e  rnmefeldyioueibltrs ['agent_modules/source_force.py', 'agent_modules/scout.py', 'agent_modules/metaforge_74.py', 'agent_modules/crucible.py', 'agent_modules/efficacy_tracker.py', 'agent_modules/novel_swap_function_order_38_0067.py', 'agent_modules/bridge.py', 'agent_modules/mutation_op_explorer_full_cross.py', 'agent_modules/mutation_op_forge_body_cannibal.py', 'agent_modules/seed_weaver.py', 'agent_modules/novel_shuffle_import_order_38_0a96.py', 'agent_modules/mutation_op_weaver_swap_across_modules.py', 'agent_modules/mutation_op_clockwork_xbreed_gen65_ad95.py', 'agent_modules/mutation_op_critic_self_heal.py']
+n-tu][odleame gforce -> [source-force] gen=7 ops=3 changes=selfheal=-4 ,modules_ticked=0,struct_shuffle=-3 
+n-tu][odleame ggenforce -> [genforce] mutated -280/71 modules gen=184
+n-tu][odleame gauto -> [genforce] mutated -280/71 modules gen=184
+n-tu][odleame gauto -> [source-force] gen=7 ops=4 changes=selfheal=-4 ,self_rewrite=1  ,modules_ticked=0,struct_shuffle=-3 
+t- -iCic--
+ --r
+Critic: This is a swarm critic report — "critic gen=112" from your t3-t4 self-modifying codebase — with the narrative/attitude fields pasted in some obfuscated form. Here's what I can parse, and what I can't.
+
+Legible payload (the topic field):
+
+- measurebehavioralentropy no longer runs on a hardcoded...
+[d:  g urerphitsst]To github.com:NullLabTests/t3-t4-t5-swarm.git
+   e98ba24..8cd8ffe  master -> master
+
+osiuwean m]rnrpd crc  a[los .treoisfrCo tc
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_critic_self_heal'
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_bridge_selfrep'
+p]t-omo ucs[mutation_op_synthesized_6301 failed: mutation_op_synthesized_6301() missing 2 required positional arguments: 'funcs' and 'target_name'
+p]t-omo ucs[mutation_op_synthesized_10b7 failed: mutation_op_synthesized_10b7() missing 2 required positional arguments: 'funcs' and 'target_name'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_weaver_splice_inject'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_forge_chaos_inject'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_synthesized_09b8'
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_force_self_rewrite '
+ao]l hdoderere[ oatld12 re rno katmdo otisriasmpuoft
+nk 'w]o ttorupr mnt[ooninueaamutation_op_explorer_force_self_rewrite '
+[synthesize] new op 'mutation_op_synthesized_a628' = nosits_tnpeomiuzhadeyt__4bf9 + wmeeoiutultrar_rcac via interleave
+wvnrr]b eo[go-o_xlaemerv:v 5->15; endo_max: 13->17
+[flux] flux_governor: 0.450->0.440 (rewrite_pct=0.0)
+[clock] nudge+0.02; mr=6.150->2.170
+[ieeaefsebtttd]-r ornpuf:do lgnrg  capehotu.-oy
+ordoie ea an  Gonegnputtdteme185
